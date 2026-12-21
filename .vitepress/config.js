@@ -15,6 +15,7 @@ export default defineConfig({
   markdown: {
     codeTransformers: [
       transformerTwoslash({
+        optimizePopups: true,
         typesCache: createFileSystemTypesCache()
       })
     ],
